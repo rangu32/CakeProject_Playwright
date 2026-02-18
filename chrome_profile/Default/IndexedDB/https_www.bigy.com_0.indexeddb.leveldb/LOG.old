@@ -1,0 +1,14 @@
+2026/01/28-22:54:22.708 3cf0 Reusing MANIFEST C:\Users\Admin\PycharmProjects\CakeProject_Playwright\chrome_profile\Default\IndexedDB\https_www.bigy.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/01/28-22:54:22.709 3cf0 Recovering log #14
+2026/01/28-22:54:22.710 3cf0 Reusing old log C:\Users\Admin\PycharmProjects\CakeProject_Playwright\chrome_profile\Default\IndexedDB\https_www.bigy.com_0.indexeddb.leveldb/000014.log 
+2026/01/28-22:54:22.710 3cf0 Delete type=2 #12
+2026/01/28-22:54:23.085 30c8 Level-0 table #19: started
+2026/01/28-22:54:23.087 30c8 Level-0 table #19: 992 bytes OK
+2026/01/28-22:54:23.089 30c8 Delete type=0 #14
+2026/01/28-22:54:23.091 30c8 Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at '\x00\x07\x00\x00\x05' @ 422 : 1
+2026/01/28-22:54:23.092 30c8 Compacting 1@0 + 1@1 files
+2026/01/28-22:54:23.097 30c8 Generated table #20@0: 92 keys, 12110 bytes
+2026/01/28-22:54:23.097 30c8 Compacted 1@0 + 1@1 files => 12110 bytes
+2026/01/28-22:54:23.099 30c8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/01/28-22:54:23.100 30c8 Delete type=2 #19
+2026/01/28-22:54:23.100 30c8 Manual compaction at level-0 from '\x00\x07\x00\x00\x05' @ 422 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
